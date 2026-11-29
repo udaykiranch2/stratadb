@@ -1,0 +1,6 @@
+.git
+.local
+.local-build.log
+.env
+**/target
+**/*.jfr

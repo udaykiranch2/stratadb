@@ -1,0 +1,10 @@
+target/
+.idea/
+.classpath
+.project
+.settings/
+.factorypath
+.local/
+.local-build.log
+.env
+*.jfr
